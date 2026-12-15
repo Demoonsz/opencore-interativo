@@ -36,3 +36,33 @@ Projeto autoral em evolução. Recursos podem variar conforme a edição disponi
 ## Autor
 
 Gustavo Oliveira — [Demoonsz](https://github.com/Demoonsz).
+
+## Abordagem do projeto
+
+A proposta é transformar referências técnicas dispersas em material de consulta estruturado. A organização por componentes e capítulos busca facilitar a identificação de informações relevantes sem substituir a análise individual de compatibilidade.
+
+O projeto distingue documentação, catálogos e configuração efetiva: consultar uma referência não significa que uma EFI esteja pronta para ser instalada.
+
+## Próximos passos propostos
+
+- Documentar a versão e a origem dos catálogos técnicos.
+- Registrar requisitos de cada edição e exemplos de utilização.
+- Revisar links externos e informações de compatibilidade.
+- Incluir um histórico de mudanças associado às versões publicadas.
+
+## Limitações
+
+O comportamento pode variar conforme a versão do OpenCore, o hardware e a edição da ferramenta. A documentação não representa uma certificação de compatibilidade.
+
+## Feedback
+
+Sugestões e problemas podem ser registrados em [Issues](https://github.com/Demoonsz/opencore-interativo/issues). Ao relatar um problema, informe a versão utilizada, o ambiente, os passos para reproduzir e o resultado esperado. Não inclua dados pessoais ou credenciais.
+
+## Outros projetos do portfólio
+
+- [Entre Lugares](https://github.com/Demoonsz/entre-lugares)
+- [Meu Caderno](https://github.com/Demoonsz/caderno)
+- [Fluxo](https://github.com/Demoonsz/fluxo)
+- [Finance Manager](https://github.com/Demoonsz/finance-manager)
+
+[Perfil de Gustavo Oliveira no GitHub](https://github.com/Demoonsz)
